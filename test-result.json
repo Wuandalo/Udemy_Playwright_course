@@ -1,0 +1,35 @@
+{
+  "test": "Running tests for Gustavo",
+  "status": "passed",
+  "executionOnTime": 2008,
+  "errors": []
+}
+
+{
+  "test": "Running tests for Marku",
+  "status": "passed",
+  "executionOnTime": 1039,
+  "errors": []
+}
+
+{
+  "test": "Running tests for Guigui",
+  "status": "passed",
+  "executionOnTime": 1243,
+  "errors": []
+}
+
+{
+  "test": "Running tests for Marcella",
+  "status": "passed",
+  "executionOnTime": 1169,
+  "errors": []
+}
+
+{
+  "test": "Running tests for Laura",
+  "status": "passed",
+  "executionOnTime": 929,
+  "errors": []
+}
+

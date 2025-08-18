@@ -3,7 +3,7 @@ import { PlaywrightTestConfig } from "@playwright/test";
 const config: PlaywrightTestConfig = {
     timeout: 6000,
     retries: 2,
-    testDir: 'tests/tips',
+    testDir: 'tests/',
     use:{
         headless: true,
         viewport: { width: 1280, height: 720},

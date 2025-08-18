@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test'
-import { assertTitle, loadHomePage } from '../helpers'
+import { assertTitle, loadHomePage } from '../utils/helpers'
 
 test("Hello world test", async ({page}) =>{
     await page.goto("http://example.com")

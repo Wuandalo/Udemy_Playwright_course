@@ -1,10 +1,10 @@
-import {test, expect} from "@playwright/test"
+import {test} from "@playwright/test"
 
 
 test.describe("Tips & Tricks Section",()=>{
 
     //Pass all the details about the test, test project and test configuration
-    test.skip('TestInfo Object',async({page}, testInfo)=>{
+    test('TestInfo Object',async({page}, testInfo)=>{
         await page.goto('https://www.example.com')
         console.log(testInfo)
     })
@@ -22,14 +22,14 @@ test.describe("Tips & Tricks Section",()=>{
     //Parametrized test (multiple scenarios)
     const people = ["Gustavo","Marku","Guigui","Marcella","Laura"]
     for(const name of people){
-        test.only(`Running tests for ${name}`,async({page})=>{
+        test(`Running tests for ${name}`,async({page})=>{
             await page.goto('http://zero.webappsecurity.com/index.html')
             await page.fill("#searchTerm",name)
         })
     }
 
     test("Mouse moviment Simulation",async({page})=>{
-        await page.goto('https://example.com')
+        await page.goto('https://en.wikipedia.org/wiki/Main_Page')
         await page.mouse.down()
         await page.mouse.up()
     })

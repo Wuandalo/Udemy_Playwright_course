@@ -1,5 +1,4 @@
 import {test, expect} from '@playwright/test'
-import { request } from 'http'
 
 test.describe.parallel("API testing",()=>{
     const baseUrl = "https://reqres.in/api/"

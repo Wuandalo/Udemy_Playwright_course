@@ -1,14 +1,13 @@
-import {Locator, Page} from '@playwright/test'
+import { Locator, Page } from '@playwright/test';
 
-export class AbstractPage{
-    readonly page: Page
+export class AbstractPage {
+   readonly page: Page;
 
-    constructor(page: Page){
-        this.page=page
-    }
+   constructor(page: Page) {
+      this.page = page;
+   }
 
-    async wait(time: any){
-        await this.page.waitForTimeout(time)
-    }
-    
+   async wait(time: any) {
+      await this.page.waitForTimeout(time);
+   }
 }
